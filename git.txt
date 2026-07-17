@@ -1,3 +1,3 @@
 git add .             -> to stage all the files 
 git commit -m "your message"    -> to add a commit message 
-git push origin main 
+git push origin main  
